@@ -1,0 +1,25 @@
+{
+  "generator": "deepseek-v4-pro",
+  "validator": "gpt-6.1-sol",
+  "judge": "gpt-6.1-sol",
+  "second_judge": "qwen-max",
+  "tested": [
+    "qwen3.5-plus",
+    "deepseek-v4.1-flash",
+    "qwen3.6-27b",
+    "gpt-5.4-mini"
+  ],
+  "method_base": "qwen3.6-27b",
+  "teacher": "gpt-6.1-sol",
+  "embedding": "text-embedding-v4",
+  "extra": {
+    "qwen3.5-plus": {
+      "enable_thinking": false
+    },
+    "qwen3.6-27b": {
+      "enable_thinking": false
+    }
+  },
+  "temperature": 0.0,
+  "run_date": "2026-12-03"
+}
